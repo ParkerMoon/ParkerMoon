@@ -1,0 +1,3 @@
+Git is a version control
+I learned how to add and commit changes in my project
+I learned about branchs and how they work
