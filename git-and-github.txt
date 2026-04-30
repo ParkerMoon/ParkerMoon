@@ -1,3 +1,6 @@
 Git is a version control
 I learned how to add and commit changes in my project
 I learned about branchs and how they work
+Github hosts my code
+Git is a really good place to collaborate
+I learned how to push from git to Github
