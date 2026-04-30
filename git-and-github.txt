@@ -1,0 +1,3 @@
+Github hosts my code
+Git is a really good place to collaborate
+I learned how to push from git to Github
